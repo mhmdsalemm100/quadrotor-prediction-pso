@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "runs": 150,
+  "missing_runs": 0,
+  "failed_or_incomplete_runs": 0,
+  "optimizer_evaluations": 270000,
+  "budget_per_run": 1800,
+  "obl_screening_evaluations_per_run": 128,
+  "unchanged_frozen_files": 945,
+  "original_results_unchanged": true,
+  "hardware_runs": 0
+}

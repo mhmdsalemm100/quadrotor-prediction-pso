@@ -1,0 +1,31 @@
+{
+  "method": "obl_baseline",
+  "plant": "Drone_46",
+  "seed": 590101,
+  "evaluations": 1800,
+  "optimizer_seconds": 15.982761899998877,
+  "validation_seconds": 0.1126300000178162,
+  "checkpoints": [
+    {
+      "evaluations": 1800,
+      "gains": [
+        13.091785540100524,
+        0.1473759344853923,
+        0.014006118072864551,
+        9.72759442847796,
+        0.06638175313370631,
+        0.002580327902763963,
+        0.40446689858055385,
+        0.055763485153678724
+      ],
+      "passed": false,
+      "fitness": 0.05690113884143827,
+      "training_feasible": true,
+      "mean_settling_s": 0.24833333333333338,
+      "worst_settling_s": 0.35400000000000004,
+      "max_overshoot_pct": 1.9743678205726978,
+      "local_passes": 60,
+      "combined_passes": 0
+    }
+  ]
+}

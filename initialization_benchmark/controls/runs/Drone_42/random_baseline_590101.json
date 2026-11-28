@@ -1,0 +1,31 @@
+{
+  "method": "random_baseline",
+  "plant": "Drone_42",
+  "seed": 590101,
+  "evaluations": 1800,
+  "optimizer_seconds": 15.17500220000511,
+  "validation_seconds": 0.1076005999930203,
+  "checkpoints": [
+    {
+      "evaluations": 1800,
+      "gains": [
+        17.77854993455851,
+        0.12634118748992537,
+        0.04838127684710688,
+        18.666965812415693,
+        0.12974350013595923,
+        0.014327337352074651,
+        0.36690350163138497,
+        0.09368433763854384
+      ],
+      "passed": true,
+      "fitness": 0.05248420856221762,
+      "training_feasible": true,
+      "mean_settling_s": 0.2325,
+      "worst_settling_s": 0.324,
+      "max_overshoot_pct": 3.5585893014574044,
+      "local_passes": 60,
+      "combined_passes": 0
+    }
+  ]
+}

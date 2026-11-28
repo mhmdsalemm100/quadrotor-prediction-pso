@@ -7,10 +7,12 @@ authors:
     given-names: Mohammad S.
   - family-names: Ahmed
     given-names: Sherif
+  - family-names: Hafeez
+    given-names: Yasir
   - family-names: Ali
     given-names: Syed Saad Azhar
-version: "1.0.0"
-date-released: "2026-11-18"
+version: "1.1.0"
+date-released: "2026-11-28"
 license: MIT
 keywords:
   - particle swarm optimization

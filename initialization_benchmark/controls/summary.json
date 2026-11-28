@@ -1,0 +1,762 @@
+{
+  "audit": {
+    "status": "PASS",
+    "runs": 150,
+    "missing_runs": 0,
+    "failed_or_incomplete_runs": 0,
+    "optimizer_evaluations": 270000,
+    "budget_per_run": 1800,
+    "obl_screening_evaluations_per_run": 128,
+    "unchanged_frozen_files": 945,
+    "original_results_unchanged": true,
+    "hardware_runs": 0
+  },
+  "comparison": [
+    {
+      "method": "random",
+      "passes": 13,
+      "runs": 30,
+      "median_final_cost": 0.05548743656195715,
+      "q25": 0.04994293157548595,
+      "q75": 0.059126056167657974
+    },
+    {
+      "method": "lhs",
+      "passes": 15,
+      "runs": 30,
+      "median_final_cost": 0.05333063477903285,
+      "q25": 0.04920363036884482,
+      "q75": 0.057689450176198864
+    },
+    {
+      "method": "obl",
+      "passes": 15,
+      "runs": 30,
+      "median_final_cost": 0.05425064149246152,
+      "q25": 0.04964252856969299,
+      "q75": 0.0572318172670427
+    },
+    {
+      "method": "chaotic",
+      "passes": 8,
+      "runs": 30,
+      "median_final_cost": 0.05796764776587553,
+      "q25": 0.05177066248963077,
+      "q75": 0.06048153466073569
+    },
+    {
+      "method": "predictions",
+      "passes": 22,
+      "runs": 30,
+      "median_final_cost": 0.05249091201541288,
+      "q25": 0.04741593507938244,
+      "q75": 0.056972794205765766
+    },
+    {
+      "method": "library",
+      "passes": 24,
+      "runs": 30,
+      "median_final_cost": 0.05162541040779611,
+      "q25": 0.04762619510287,
+      "q75": 0.056648853958135854
+    },
+    {
+      "method": "hybrid",
+      "passes": 25,
+      "runs": 30,
+      "median_final_cost": 0.05224946565774735,
+      "q25": 0.047831259994520474,
+      "q75": 0.057003242986512236
+    },
+    {
+      "method": "random_baseline",
+      "passes": 10,
+      "runs": 30,
+      "median_final_cost": 0.0555334831611216,
+      "q25": 0.049924807712100505,
+      "q75": 0.05759283423029701
+    },
+    {
+      "method": "lhs_baseline",
+      "passes": 14,
+      "runs": 30,
+      "median_final_cost": 0.052801354046298744,
+      "q25": 0.049239790233073254,
+      "q75": 0.05836993621349598
+    },
+    {
+      "method": "obl_baseline",
+      "passes": 10,
+      "runs": 30,
+      "median_final_cost": 0.05467540471339757,
+      "q25": 0.049476448054536964,
+      "q75": 0.057024047492085644
+    },
+    {
+      "method": "chaotic_baseline",
+      "passes": 12,
+      "runs": 30,
+      "median_final_cost": 0.05646099989065283,
+      "q25": 0.05130218557473525,
+      "q75": 0.05878824638493573
+    },
+    {
+      "method": "nominal_neighborhood",
+      "passes": 7,
+      "runs": 30,
+      "median_final_cost": 0.05447256883386252,
+      "q25": 0.04991359824408601,
+      "q75": 0.05810006075221886
+    }
+  ],
+  "tests": [
+    {
+      "comparator": "random_baseline",
+      "seed_pairs": 30,
+      "seed_wilcoxon_p": 1.30385160446167e-07,
+      "plant_pairs": 10,
+      "plant_wilcoxon_p": 0.001953125,
+      "plant_signflip_p": 0.001953125,
+      "hybrid_seed_wins": 28,
+      "hybrid_seed_ties": 0,
+      "hybrid_plant_wins": 10,
+      "seed_wilcoxon_holm_p": 5.21540641784668e-07,
+      "plant_wilcoxon_holm_p": 0.009765625,
+      "plant_signflip_holm_p": 0.009765625
+    },
+    {
+      "comparator": "lhs_baseline",
+      "seed_pairs": 30,
+      "seed_wilcoxon_p": 6.917864084243774e-06,
+      "plant_pairs": 10,
+      "plant_wilcoxon_p": 0.001953125,
+      "plant_signflip_p": 0.001953125,
+      "hybrid_seed_wins": 26,
+      "hybrid_seed_ties": 0,
+      "hybrid_plant_wins": 10,
+      "seed_wilcoxon_holm_p": 6.917864084243774e-06,
+      "plant_wilcoxon_holm_p": 0.009765625,
+      "plant_signflip_holm_p": 0.009765625
+    },
+    {
+      "comparator": "obl_baseline",
+      "seed_pairs": 30,
+      "seed_wilcoxon_p": 3.2391399145126343e-06,
+      "plant_pairs": 10,
+      "plant_wilcoxon_p": 0.00390625,
+      "plant_signflip_p": 0.00390625,
+      "hybrid_seed_wins": 24,
+      "hybrid_seed_ties": 0,
+      "hybrid_plant_wins": 9,
+      "seed_wilcoxon_holm_p": 6.4782798290252686e-06,
+      "plant_wilcoxon_holm_p": 0.009765625,
+      "plant_signflip_holm_p": 0.009765625
+    },
+    {
+      "comparator": "chaotic_baseline",
+      "seed_pairs": 30,
+      "seed_wilcoxon_p": 2.551823854446411e-07,
+      "plant_pairs": 10,
+      "plant_wilcoxon_p": 0.001953125,
+      "plant_signflip_p": 0.001953125,
+      "hybrid_seed_wins": 26,
+      "hybrid_seed_ties": 0,
+      "hybrid_plant_wins": 10,
+      "seed_wilcoxon_holm_p": 7.655471563339233e-07,
+      "plant_wilcoxon_holm_p": 0.009765625,
+      "plant_signflip_holm_p": 0.009765625
+    },
+    {
+      "comparator": "nominal_neighborhood",
+      "seed_pairs": 30,
+      "seed_wilcoxon_p": 8.009374141693115e-08,
+      "plant_pairs": 10,
+      "plant_wilcoxon_p": 0.001953125,
+      "plant_signflip_p": 0.001953125,
+      "hybrid_seed_wins": 27,
+      "hybrid_seed_ties": 0,
+      "hybrid_plant_wins": 10,
+      "seed_wilcoxon_holm_p": 4.0046870708465576e-07,
+      "plant_wilcoxon_holm_p": 0.009765625,
+      "plant_signflip_holm_p": 0.009765625
+    }
+  ],
+  "tolerance": [
+    {
+      "cohort": "Drone_31-40",
+      "method": "random",
+      "tolerance": 1.0,
+      "passes": 1,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "random",
+      "tolerance": 1.05,
+      "passes": 15,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "random",
+      "tolerance": 1.1,
+      "passes": 21,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "lhs",
+      "tolerance": 1.0,
+      "passes": 2,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "lhs",
+      "tolerance": 1.05,
+      "passes": 15,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "lhs",
+      "tolerance": 1.1,
+      "passes": 20,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "obl",
+      "tolerance": 1.0,
+      "passes": 0,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "obl",
+      "tolerance": 1.05,
+      "passes": 15,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "obl",
+      "tolerance": 1.1,
+      "passes": 20,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "chaotic",
+      "tolerance": 1.0,
+      "passes": 1,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "chaotic",
+      "tolerance": 1.05,
+      "passes": 13,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "chaotic",
+      "tolerance": 1.1,
+      "passes": 20,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "predictions",
+      "tolerance": 1.0,
+      "passes": 7,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "predictions",
+      "tolerance": 1.05,
+      "passes": 24,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "predictions",
+      "tolerance": 1.1,
+      "passes": 28,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "library",
+      "tolerance": 1.0,
+      "passes": 6,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "library",
+      "tolerance": 1.05,
+      "passes": 25,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "library",
+      "tolerance": 1.1,
+      "passes": 29,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "hybrid",
+      "tolerance": 1.0,
+      "passes": 6,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "hybrid",
+      "tolerance": 1.05,
+      "passes": 25,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "hybrid",
+      "tolerance": 1.1,
+      "passes": 28,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "random_baseline",
+      "tolerance": 1.0,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "random_baseline",
+      "tolerance": 1.05,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "random_baseline",
+      "tolerance": 1.1,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "lhs_baseline",
+      "tolerance": 1.0,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "lhs_baseline",
+      "tolerance": 1.05,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "lhs_baseline",
+      "tolerance": 1.1,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "obl_baseline",
+      "tolerance": 1.0,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "obl_baseline",
+      "tolerance": 1.05,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "obl_baseline",
+      "tolerance": 1.1,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "chaotic_baseline",
+      "tolerance": 1.0,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "chaotic_baseline",
+      "tolerance": 1.05,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "chaotic_baseline",
+      "tolerance": 1.1,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "nominal_neighborhood",
+      "tolerance": 1.0,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "nominal_neighborhood",
+      "tolerance": 1.05,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_31-40",
+      "method": "nominal_neighborhood",
+      "tolerance": 1.1,
+      "passes": "not run",
+      "runs": 0,
+      "status": "not run"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "random",
+      "tolerance": 1.0,
+      "passes": 2,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "random",
+      "tolerance": 1.05,
+      "passes": 13,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "random",
+      "tolerance": 1.1,
+      "passes": 20,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "lhs",
+      "tolerance": 1.0,
+      "passes": 4,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "lhs",
+      "tolerance": 1.05,
+      "passes": 15,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "lhs",
+      "tolerance": 1.1,
+      "passes": 22,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "obl",
+      "tolerance": 1.0,
+      "passes": 2,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "obl",
+      "tolerance": 1.05,
+      "passes": 15,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "obl",
+      "tolerance": 1.1,
+      "passes": 22,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "chaotic",
+      "tolerance": 1.0,
+      "passes": 1,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "chaotic",
+      "tolerance": 1.05,
+      "passes": 8,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "chaotic",
+      "tolerance": 1.1,
+      "passes": 14,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "predictions",
+      "tolerance": 1.0,
+      "passes": 6,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "predictions",
+      "tolerance": 1.05,
+      "passes": 22,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "predictions",
+      "tolerance": 1.1,
+      "passes": 27,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "library",
+      "tolerance": 1.0,
+      "passes": 8,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "library",
+      "tolerance": 1.05,
+      "passes": 24,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "library",
+      "tolerance": 1.1,
+      "passes": 27,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "hybrid",
+      "tolerance": 1.0,
+      "passes": 8,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "hybrid",
+      "tolerance": 1.05,
+      "passes": 25,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "hybrid",
+      "tolerance": 1.1,
+      "passes": 28,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "random_baseline",
+      "tolerance": 1.0,
+      "passes": 3,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "random_baseline",
+      "tolerance": 1.05,
+      "passes": 10,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "random_baseline",
+      "tolerance": 1.1,
+      "passes": 20,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "lhs_baseline",
+      "tolerance": 1.0,
+      "passes": 4,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "lhs_baseline",
+      "tolerance": 1.05,
+      "passes": 14,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "lhs_baseline",
+      "tolerance": 1.1,
+      "passes": 20,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "obl_baseline",
+      "tolerance": 1.0,
+      "passes": 4,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "obl_baseline",
+      "tolerance": 1.05,
+      "passes": 10,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "obl_baseline",
+      "tolerance": 1.1,
+      "passes": 21,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "chaotic_baseline",
+      "tolerance": 1.0,
+      "passes": 1,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "chaotic_baseline",
+      "tolerance": 1.05,
+      "passes": 12,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "chaotic_baseline",
+      "tolerance": 1.1,
+      "passes": 20,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "nominal_neighborhood",
+      "tolerance": 1.0,
+      "passes": 3,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "nominal_neighborhood",
+      "tolerance": 1.05,
+      "passes": 7,
+      "runs": 30,
+      "status": "available"
+    },
+    {
+      "cohort": "Drone_41-50",
+      "method": "nominal_neighborhood",
+      "tolerance": 1.1,
+      "passes": 16,
+      "runs": 30,
+      "status": "available"
+    }
+  ]
+}

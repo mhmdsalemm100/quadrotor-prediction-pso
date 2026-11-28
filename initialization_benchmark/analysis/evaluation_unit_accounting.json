@@ -1,0 +1,10 @@
+{
+  "label_evaluations": 1958400,
+  "random_target_crossing": 1796,
+  "hybrid_target_crossing": 965,
+  "saved_evaluations": 831,
+  "break_even_tasks": 2357,
+  "basis": "Objective evaluations, six command scenarios per objective; first benchmark common-target crossing.",
+  "exclusions": "Fitting, prediction, selection, development, validation and elapsed-time conversion.",
+  "supersedes": "Earlier time-based break-even estimates retained in historical raw outputs only."
+}

@@ -1,0 +1,1280 @@
+{
+  "analyze_controls.py": {
+    "bytes": 8661,
+    "sha256": "d2d6cc3fe75d9c6cedec9842af8cc41f2ac44fafbd45bff2bb2d02b60e291e89"
+  },
+  "AUDIT.json": {
+    "bytes": 301,
+    "sha256": "344f6ae2e2b847ff2779368962f7215eb0cfb5585b5a5b44dcb5cafe5801fef9"
+  },
+  "code_provenance.json": {
+    "bytes": 721,
+    "sha256": "111bbfccf9a3623427f7022839612c83afd18c285d8034afbc5fe9648fc2b782",
+    "note": "personal path prefixes replaced with WORKSPACE/SOURCE_STUDY/USER_HOME for publication"
+  },
+  "comparison_all_12_arms.csv": {
+    "bytes": 984,
+    "sha256": "65d6bd0f8c0d89f8aa93efee2d35214155df3d62232713205cca05459009de6c"
+  },
+  "final_gains.csv": {
+    "bytes": 28845,
+    "sha256": "67eeec48c20a9d6ad2e7829e5f00cb6be78d88d12dff7396c6c784cf1c71a069"
+  },
+  "hybrid_vs_controls_statistics.csv": {
+    "bytes": 815,
+    "sha256": "849ddd7617f79cd2edd4f46f91b501258e06e7b40790f72a3a70d580e08a39aa"
+  },
+  "inputs.json": {
+    "bytes": 62245,
+    "sha256": "8b9f4a2ab8289f3f00aa28477145fd8fd41bac724f4606de486791bcdac2082c"
+  },
+  "new_runs.csv": {
+    "bytes": 18207,
+    "sha256": "43fd3e105ea8c94b4c7c8ad37702c09ecf7db36bc6d76f50a32027aa48839afa"
+  },
+  "obl_baseline_retention.json": {
+    "bytes": 3333,
+    "sha256": "b299721ed666a7e0dd5a6ea3784813083c978f4e8b820db4ed58e44a3989ce0b"
+  },
+  "plants.json": {
+    "bytes": 5582,
+    "sha256": "30ef5150db68cb306c5924b4ad3dad6cc5427d0c4ac3ffa075e100eb0ceacc8a"
+  },
+  "protocol.json": {
+    "bytes": 139961,
+    "sha256": "0b56ea37f323ae6dae5bf0f32d3441e49d25d3f5e56f078cd5eb26e439ebb2b3",
+    "note": "personal path prefixes replaced with WORKSPACE/SOURCE_STUDY/USER_HOME for publication"
+  },
+  "README.txt": {
+    "bytes": 3029,
+    "sha256": "402e74ce9bb630edd43cec9220fa7b814d05fe9ecc2561bd48702f20ffa021b4"
+  },
+  "RESULTS.txt": {
+    "bytes": 2075,
+    "sha256": "ccecc1f238dda4a77f82655aceb0ef478bbff91467dfc1542507d49966e5064f"
+  },
+  "run_controls.py": {
+    "bytes": 6394,
+    "sha256": "e426efe5df2c1ef92e165e7e9486e59e32842dbb3efb943edf583badff0651d6"
+  },
+  "status.json": {
+    "bytes": 104,
+    "sha256": "4bf686c4c18b77c85be1b35b2d0e45a28c960661b5d070d4148663ecefe24144"
+  },
+  "summary.json": {
+    "bytes": 17644,
+    "sha256": "602c0bee2713504c455797a26765421bf726eeb829962eb5cb1c0a510ca8b151"
+  },
+  "tolerance_per_run.csv": {
+    "bytes": 247205,
+    "sha256": "62f11be999c08257444dc81c5f90facfa715b65d6d256b2140a9f76bd5172387"
+  },
+  "tolerance_sensitivity.csv": {
+    "bytes": 3233,
+    "sha256": "a280fdb6315f92b659ce6423009fafaec25a95a1e98c5892b42dce8685d7ed31"
+  },
+  "verify_exports.py": {
+    "bytes": 1892,
+    "sha256": "bb9d7d5299b106729dc5b6e69bed92199b0718d295847cfa5ba9cb91ce4f49e1"
+  },
+  "runs/Drone_41/chaotic_baseline_590101.json": {
+    "bytes": 810,
+    "sha256": "d9e290b533ebab3ec97ba4eb40b01aba325ccae10fdbb9b3a0f3872a7f62d176"
+  },
+  "runs/Drone_41/chaotic_baseline_590101.npz": {
+    "bytes": 142666,
+    "sha256": "ce41fbe6ad328643d17a33c55a14c13af457525bd2f85936f4a157f0be379633"
+  },
+  "runs/Drone_41/chaotic_baseline_590102.json": {
+    "bytes": 806,
+    "sha256": "73ee0311f064c4b899310199b9a988f613e06836634613676b4736ffaa3c6394"
+  },
+  "runs/Drone_41/chaotic_baseline_590102.npz": {
+    "bytes": 142734,
+    "sha256": "363f037d7919b4e3414d50a7771387efacc97879ffeb1008a0c417a4eba333d4"
+  },
+  "runs/Drone_41/chaotic_baseline_590103.json": {
+    "bytes": 807,
+    "sha256": "dbcfa2d5bf3700799295493e91524e71a504fd8a069671e02c14f5429f01b3c7"
+  },
+  "runs/Drone_41/chaotic_baseline_590103.npz": {
+    "bytes": 140876,
+    "sha256": "2a0c0ac5ed3be543f92098d0ab90fbc0f66c9acfa8c9cf6c5dfd03efaadc7515"
+  },
+  "runs/Drone_41/lhs_baseline_590101.json": {
+    "bytes": 804,
+    "sha256": "f14be20e5e2efe2fa094dbc435225f79a321e148159a168cf194214428a9cf3d"
+  },
+  "runs/Drone_41/lhs_baseline_590101.npz": {
+    "bytes": 142449,
+    "sha256": "eb5f408dfc06a7c218d74f45e59b7d61f24ae7a17602904a1edbeb4b702223e4"
+  },
+  "runs/Drone_41/lhs_baseline_590102.json": {
+    "bytes": 801,
+    "sha256": "73a796525de61a25bf025c1c5d2a498749e8abb6089c4fc478a510fc23ec064a"
+  },
+  "runs/Drone_41/lhs_baseline_590102.npz": {
+    "bytes": 142562,
+    "sha256": "b14f66d86c7649d28ec6f1b39c9c22fa8a2006ca8b2bd26d58c71bd4d98ecc5e"
+  },
+  "runs/Drone_41/lhs_baseline_590103.json": {
+    "bytes": 803,
+    "sha256": "3da46a9ce1f2b3900652ac5973e790a9498c9b7df7000ff38434075fb12ae1c3"
+  },
+  "runs/Drone_41/lhs_baseline_590103.npz": {
+    "bytes": 141605,
+    "sha256": "322fa9e83fd834b53c0217ffdc10e2a9cdc7823f6bc6f53915170f5ea5107156"
+  },
+  "runs/Drone_41/nominal_neighborhood_590101.json": {
+    "bytes": 808,
+    "sha256": "f16913ae481d306d388a4c238f07d0769658e9b5ac53738697678ba891ae4bf9"
+  },
+  "runs/Drone_41/nominal_neighborhood_590101.npz": {
+    "bytes": 142959,
+    "sha256": "2c766c3ad81cf5597d254e84cbdaea7bc46dbb05f9d3ad8311f2ec242e7a92f8"
+  },
+  "runs/Drone_41/nominal_neighborhood_590102.json": {
+    "bytes": 809,
+    "sha256": "8364928465a18a8c044282a471b80dbc973276d4a85656ea7f7daeac5680c043"
+  },
+  "runs/Drone_41/nominal_neighborhood_590102.npz": {
+    "bytes": 142261,
+    "sha256": "589e2d4248b34414fd71a717eaeba77950251e0d46c2a673f87ff4fd5f70a5ce"
+  },
+  "runs/Drone_41/nominal_neighborhood_590103.json": {
+    "bytes": 795,
+    "sha256": "fa15925b6b8f1298c15c2fa1100671f5e5f598464df39c419fcbe30038265575"
+  },
+  "runs/Drone_41/nominal_neighborhood_590103.npz": {
+    "bytes": 142574,
+    "sha256": "80a550dfc8a11ee209a28dd709b02d81986a3380aaa71c547295885e95e6bee7"
+  },
+  "runs/Drone_41/obl_baseline_590101.json": {
+    "bytes": 801,
+    "sha256": "87e97dcc172a9040443c6ab4def0b54f2700ba2352c859a1ab8009e776ae3eb8"
+  },
+  "runs/Drone_41/obl_baseline_590101.npz": {
+    "bytes": 146906,
+    "sha256": "0f7bb9b14b74692d32bfe0e52e2335331a494103afc1bf60055c9f84a168a558"
+  },
+  "runs/Drone_41/obl_baseline_590102.json": {
+    "bytes": 787,
+    "sha256": "836c583991633a0429041daf81f938453d4360840e3016ebf519ff4467fbe489"
+  },
+  "runs/Drone_41/obl_baseline_590102.npz": {
+    "bytes": 145921,
+    "sha256": "6619582ebc3b97874c62cfdd48ab0098f30c83bec0b308c20fca59558faa661f"
+  },
+  "runs/Drone_41/obl_baseline_590103.json": {
+    "bytes": 806,
+    "sha256": "32d72c2436e88458d91c31054d546dc8a30c3d9b93a5428b0e1afa9c487ff520"
+  },
+  "runs/Drone_41/obl_baseline_590103.npz": {
+    "bytes": 146833,
+    "sha256": "3f1f3091870ff6453b9628dec4f2f2e54843062b69a89c486afd3b298999d01f"
+  },
+  "runs/Drone_41/random_baseline_590101.json": {
+    "bytes": 808,
+    "sha256": "d9381b533e7affbf7f7ee7148a483f4c1571ad0947782d84c955895f0cd52dfb"
+  },
+  "runs/Drone_41/random_baseline_590101.npz": {
+    "bytes": 143156,
+    "sha256": "662c6341645046e8c18cd30723be29e674d9afbddd68ecea8c234183a91a72c7"
+  },
+  "runs/Drone_41/random_baseline_590102.json": {
+    "bytes": 804,
+    "sha256": "be8d4055a5ea4a7b8081853601a1de4db75712e008276205ef494dc8da7e3ba7"
+  },
+  "runs/Drone_41/random_baseline_590102.npz": {
+    "bytes": 142389,
+    "sha256": "87096db88975b948e9da612b43ed86a48a75f23379ac4139ee8f3cebb17a589e"
+  },
+  "runs/Drone_41/random_baseline_590103.json": {
+    "bytes": 797,
+    "sha256": "aa17c69560b4eaaccc64d130e0bd85b91f1979e9916c9a4f8f5f984169a373fe"
+  },
+  "runs/Drone_41/random_baseline_590103.npz": {
+    "bytes": 141562,
+    "sha256": "32743dff9a3f70bae5116426b7d4e323bc414f2a2ff8cac1149630e8944b8670"
+  },
+  "runs/Drone_42/chaotic_baseline_590101.json": {
+    "bytes": 802,
+    "sha256": "8aa2796b8fb5238140edbacf8a0f9048e9a0e2880660dce3f6003bd5be753615"
+  },
+  "runs/Drone_42/chaotic_baseline_590101.npz": {
+    "bytes": 142853,
+    "sha256": "517ce3559196cb1efcfb662a798c1ec0e37c228424b7a492818ffd959f90620b"
+  },
+  "runs/Drone_42/chaotic_baseline_590102.json": {
+    "bytes": 793,
+    "sha256": "3d9f2d084f5dab8d715ce0c9fb9f595f5378b234f04bbd010afe717d5c4b6c54"
+  },
+  "runs/Drone_42/chaotic_baseline_590102.npz": {
+    "bytes": 142722,
+    "sha256": "e3f485516ebac4c7090ecdf634c7b5f60ace61ea3b7e625c28ae1fcca5c52971"
+  },
+  "runs/Drone_42/chaotic_baseline_590103.json": {
+    "bytes": 819,
+    "sha256": "b4d2c8bef384adf1c5395fa72cffbefd2070ac17d5396efb2f3a0607511311d6"
+  },
+  "runs/Drone_42/chaotic_baseline_590103.npz": {
+    "bytes": 141748,
+    "sha256": "1adce724bc4160e42be2e1e9cbe9e3a553e47b8d5cf3417d5ed5b5664c5df3cf"
+  },
+  "runs/Drone_42/lhs_baseline_590101.json": {
+    "bytes": 785,
+    "sha256": "df9da8d165d58912526344f83cd3f78c1cc4f327b1f7fdfbe3327bbbce922f9c"
+  },
+  "runs/Drone_42/lhs_baseline_590101.npz": {
+    "bytes": 143052,
+    "sha256": "5238b77a7af6714d09adb02bfc4e5571f0df7cd19ede342c4015fb808f241f47"
+  },
+  "runs/Drone_42/lhs_baseline_590102.json": {
+    "bytes": 801,
+    "sha256": "ca37e4ea3b576e16aa7e357d9b8b842d3fbe47cc7955ae6d981b7d67ee62aaed"
+  },
+  "runs/Drone_42/lhs_baseline_590102.npz": {
+    "bytes": 142739,
+    "sha256": "ec97ae88de02f894ef2c5bfc77afd77cd35aba6f1cdfa4f5ce529a1d48a3f72b"
+  },
+  "runs/Drone_42/lhs_baseline_590103.json": {
+    "bytes": 790,
+    "sha256": "8886603c2a20ebf7992542d83d0be2b535796cecd45c69b338bf754b8df9e831"
+  },
+  "runs/Drone_42/lhs_baseline_590103.npz": {
+    "bytes": 142884,
+    "sha256": "f459562f1814cd4190427c8edaf13668ab248d2047eb58fb9c78bc8b141c554d"
+  },
+  "runs/Drone_42/nominal_neighborhood_590101.json": {
+    "bytes": 807,
+    "sha256": "00ca0d8af6a37e542affe5164394df7c47197e208975337fc4e1813e993e6a1d"
+  },
+  "runs/Drone_42/nominal_neighborhood_590101.npz": {
+    "bytes": 142509,
+    "sha256": "ac974759427e5aefcecd9322efbba5cb49f12b352c70fa5d9a8f9e8be6c34add"
+  },
+  "runs/Drone_42/nominal_neighborhood_590102.json": {
+    "bytes": 810,
+    "sha256": "e202308194514849d6c47b801b6a21abea6ace2576452eda454e6246418eb0c9"
+  },
+  "runs/Drone_42/nominal_neighborhood_590102.npz": {
+    "bytes": 142674,
+    "sha256": "6e84a8cd67872baf775c01d050a5dfb28ed53e7ec021934aba488540caaaf007"
+  },
+  "runs/Drone_42/nominal_neighborhood_590103.json": {
+    "bytes": 797,
+    "sha256": "d7a39acbf165bbdb62bb8b884b12772eca5b887ee71d05790b94f02664ad516b"
+  },
+  "runs/Drone_42/nominal_neighborhood_590103.npz": {
+    "bytes": 142371,
+    "sha256": "7f4e861b0d9a6c111e97d8cb7db119f9d8aaa10bcfea207aa738e41945375b92"
+  },
+  "runs/Drone_42/obl_baseline_590101.json": {
+    "bytes": 801,
+    "sha256": "586d1ee0d3c308916d1444c2944867bd3b454ab098ce0717fa2be65c53c44297"
+  },
+  "runs/Drone_42/obl_baseline_590101.npz": {
+    "bytes": 146778,
+    "sha256": "0407a064875a3b36fc6c8e47b326376e0edefdfe71e1b9cfbb4a898800d253db"
+  },
+  "runs/Drone_42/obl_baseline_590102.json": {
+    "bytes": 804,
+    "sha256": "434ff2baf73ff93e6a8af28e3c2721dc88d18d5b65d80ef6cd5c109e078732ab"
+  },
+  "runs/Drone_42/obl_baseline_590102.npz": {
+    "bytes": 146520,
+    "sha256": "238616e22d9776e75b6691b8f2ae90f056bac602c4ee302b090323c1ef2dec97"
+  },
+  "runs/Drone_42/obl_baseline_590103.json": {
+    "bytes": 804,
+    "sha256": "cb0930c33d869e4673e023e045a56bee8487eaa1e96373e6f77767719c46df71"
+  },
+  "runs/Drone_42/obl_baseline_590103.npz": {
+    "bytes": 146849,
+    "sha256": "db649b9423758389c7bdbaa7af92343153c32f8a998fe203cadd50583cc9972b"
+  },
+  "runs/Drone_42/random_baseline_590101.json": {
+    "bytes": 790,
+    "sha256": "19b4dcb2c84d5156b6fa575c6d77d6453a14b37ee4eddf89de17abf38eb1d120"
+  },
+  "runs/Drone_42/random_baseline_590101.npz": {
+    "bytes": 142607,
+    "sha256": "f9da571a0fdd4bfce16c38debe43db5b1822b6246223c5ab0619af8ff2c75386"
+  },
+  "runs/Drone_42/random_baseline_590102.json": {
+    "bytes": 793,
+    "sha256": "a21ddfb6680be5c80fd56b1da5ce5957a35511f624cfe5a251f1b861a6d26472"
+  },
+  "runs/Drone_42/random_baseline_590102.npz": {
+    "bytes": 142393,
+    "sha256": "0f9104fe085638494671dcf88010c8e5d1f6a2c765363f7f1fced927a80fd934"
+  },
+  "runs/Drone_42/random_baseline_590103.json": {
+    "bytes": 821,
+    "sha256": "61af0530ae5eea7e29bd92c89ea04ca0355532953e2016fdceb0c6d0988e138a"
+  },
+  "runs/Drone_42/random_baseline_590103.npz": {
+    "bytes": 142148,
+    "sha256": "3435b65b840bed63e421a2e100c6a52679e05d77359c937b224559dbec40b644"
+  },
+  "runs/Drone_43/chaotic_baseline_590101.json": {
+    "bytes": 803,
+    "sha256": "c5c850ccd2df6f8084d6031439b6c96faa08240360e839ef9eef147183625158"
+  },
+  "runs/Drone_43/chaotic_baseline_590101.npz": {
+    "bytes": 142771,
+    "sha256": "c9fbf76521b694f86b579858db5e850e164431a401d821d7fc63ad3f8044b1ed"
+  },
+  "runs/Drone_43/chaotic_baseline_590102.json": {
+    "bytes": 805,
+    "sha256": "f7f21ce4e3a773450806c9517b87df54107b271bec1c1fc3e63829ac412121a4"
+  },
+  "runs/Drone_43/chaotic_baseline_590102.npz": {
+    "bytes": 142973,
+    "sha256": "839a252ca8af8e65eff97e8372e77323e83ebcdec0da1787f53330b897924717"
+  },
+  "runs/Drone_43/chaotic_baseline_590103.json": {
+    "bytes": 807,
+    "sha256": "10c5d42fc8e2d2f4abf2c0a139bad6e6688761bd52743bf215ee730c442ac567"
+  },
+  "runs/Drone_43/chaotic_baseline_590103.npz": {
+    "bytes": 141497,
+    "sha256": "47cb266a954cf183bbe54bda010261e9c06a54e336e8681815dae69d40e10277"
+  },
+  "runs/Drone_43/lhs_baseline_590101.json": {
+    "bytes": 787,
+    "sha256": "98fd6581f296351ae35bb5daaf493a355d016a73bfdbe1b9d2842791d8cd2545"
+  },
+  "runs/Drone_43/lhs_baseline_590101.npz": {
+    "bytes": 142664,
+    "sha256": "3d4fec5babdca7aa90de9e02bf6805380a4f658aecf8a471c8581c6100180499"
+  },
+  "runs/Drone_43/lhs_baseline_590102.json": {
+    "bytes": 807,
+    "sha256": "a42ff8c1c8e6a7a235bb250c02740d20cadd368dc26d89c2e9351e10fbb6ff72"
+  },
+  "runs/Drone_43/lhs_baseline_590102.npz": {
+    "bytes": 141531,
+    "sha256": "3acf8a9e85240c78c881c6bb7d50fd351f6f1dc1194477ddfa19c8dc24ddb6c9"
+  },
+  "runs/Drone_43/lhs_baseline_590103.json": {
+    "bytes": 803,
+    "sha256": "8b58ffbd4007d69a5d270494f2a7743faa8ae3a91e1a002955725a6b84c77562"
+  },
+  "runs/Drone_43/lhs_baseline_590103.npz": {
+    "bytes": 142360,
+    "sha256": "1b62fbba61a5aceef2d8d040d36f50f058ed7cfba84bed3b4c5398d81b386867"
+  },
+  "runs/Drone_43/nominal_neighborhood_590101.json": {
+    "bytes": 810,
+    "sha256": "a835b13409ea696a215b6f16023eddfe084058429645d7e0b26598554c1d6276"
+  },
+  "runs/Drone_43/nominal_neighborhood_590101.npz": {
+    "bytes": 143003,
+    "sha256": "2f63d662156010d07f26ab306a996bf43667e2e65442fada42c929b5db721668"
+  },
+  "runs/Drone_43/nominal_neighborhood_590102.json": {
+    "bytes": 789,
+    "sha256": "20c260c8dff0e16f86d27be48c51856c78a25b25a00bf269999ce2a9844cd187"
+  },
+  "runs/Drone_43/nominal_neighborhood_590102.npz": {
+    "bytes": 142429,
+    "sha256": "f6185fab467bfbaf075977fb558706cb5d41d1259308abd3fed19da216552437"
+  },
+  "runs/Drone_43/nominal_neighborhood_590103.json": {
+    "bytes": 808,
+    "sha256": "d0f5f43a974e2254e0473c42f5d29c8f6bbf2cc4772f08c3afe1585170128841"
+  },
+  "runs/Drone_43/nominal_neighborhood_590103.npz": {
+    "bytes": 142369,
+    "sha256": "4b2b4aebb42f18644b73b9b6d350a532b9ae8ab8111774bdadf0108be6dac723"
+  },
+  "runs/Drone_43/obl_baseline_590101.json": {
+    "bytes": 796,
+    "sha256": "424b32c845878a3c2428bc42faa1a04747155d38b50e3d5282640c80e8274d83"
+  },
+  "runs/Drone_43/obl_baseline_590101.npz": {
+    "bytes": 146710,
+    "sha256": "5ff49ad2819c834e9e4c4590222f9324f941ee259cfb819cfea412966d049f34"
+  },
+  "runs/Drone_43/obl_baseline_590102.json": {
+    "bytes": 786,
+    "sha256": "0905236509018817b82d4f3fe335bf8ebaaf86f19bc3edd93273306d8ab33a85"
+  },
+  "runs/Drone_43/obl_baseline_590102.npz": {
+    "bytes": 146898,
+    "sha256": "8f071f561b1fb5c685cd538598e08a2a8efd2b5fdf9f933eb80998e40ced893e"
+  },
+  "runs/Drone_43/obl_baseline_590103.json": {
+    "bytes": 805,
+    "sha256": "e20ca9208d7ebcf887997de9786b8bbb10852276a72c4d903b627f2c1af52e83"
+  },
+  "runs/Drone_43/obl_baseline_590103.npz": {
+    "bytes": 146715,
+    "sha256": "c202aa16f5e77b08c898684108a88c7227a7c009f255b4865fa9e760fe877003"
+  },
+  "runs/Drone_43/random_baseline_590101.json": {
+    "bytes": 805,
+    "sha256": "dbdbff3fce70406fcd500ff14062da21645da5b3587ec7616712482461f28148"
+  },
+  "runs/Drone_43/random_baseline_590101.npz": {
+    "bytes": 141350,
+    "sha256": "e34746284ed9ed84190190628148d0b166e2630c5e882bc8380a59fc2100dc39"
+  },
+  "runs/Drone_43/random_baseline_590102.json": {
+    "bytes": 807,
+    "sha256": "2dd4946024f74d9bdd3f4fe09f9090b30ed506fe9d02fd2a9e004315d3b6cf22"
+  },
+  "runs/Drone_43/random_baseline_590102.npz": {
+    "bytes": 142709,
+    "sha256": "2a8edd99c5d53c680ccbff8aded7007b23e4b5359e63e9034091404b897dfa54"
+  },
+  "runs/Drone_43/random_baseline_590103.json": {
+    "bytes": 808,
+    "sha256": "1f9fe93e1d952866648b403fca89753bf82da6f80572ac0018372ee9a9e64c84"
+  },
+  "runs/Drone_43/random_baseline_590103.npz": {
+    "bytes": 141704,
+    "sha256": "f277e1cb93b805a8e1087ed0cb36579b6f5279bb45257347acf34954ce92e664"
+  },
+  "runs/Drone_44/chaotic_baseline_590101.json": {
+    "bytes": 820,
+    "sha256": "a1ba99266154a6562201262c01422b44819384847c7189d1a2eecf883583da41"
+  },
+  "runs/Drone_44/chaotic_baseline_590101.npz": {
+    "bytes": 142609,
+    "sha256": "8177969852ecef89efbe826c271df02d7a357dfec4e5d2f9aab8a2bcf3aca3ad"
+  },
+  "runs/Drone_44/chaotic_baseline_590102.json": {
+    "bytes": 819,
+    "sha256": "ab93f544507fa8cdd2387e523de05577b9ef9b4389fcf89942da6aa8a65a4d5e"
+  },
+  "runs/Drone_44/chaotic_baseline_590102.npz": {
+    "bytes": 143213,
+    "sha256": "3d8f0163990e493355cce6e1f18163842fc0dc8fc314037a01bd51ba215da01f"
+  },
+  "runs/Drone_44/chaotic_baseline_590103.json": {
+    "bytes": 819,
+    "sha256": "f6548baa2bb9ef736b67902533e5c3fc360faa65f88e85cef7689ca127f4c095"
+  },
+  "runs/Drone_44/chaotic_baseline_590103.npz": {
+    "bytes": 140571,
+    "sha256": "0f49b1198db62653b88adb6d0fae82987a7b2bba242c42b6f3c0a1b3e27bc5e4"
+  },
+  "runs/Drone_44/lhs_baseline_590101.json": {
+    "bytes": 813,
+    "sha256": "24c8346d79a8eb81f00148057257013469d6d8f322a5a5b5e0359200cbdb489f"
+  },
+  "runs/Drone_44/lhs_baseline_590101.npz": {
+    "bytes": 143248,
+    "sha256": "ac8d5fe887480aacc92fd2fbc2c82285766c29bcc6ddfb910b6ff0c06444201a"
+  },
+  "runs/Drone_44/lhs_baseline_590102.json": {
+    "bytes": 816,
+    "sha256": "1eda2bb18f5a087ca8a553da94cb4b7fdf21637382fb483f0ccd531d6134d4a6"
+  },
+  "runs/Drone_44/lhs_baseline_590102.npz": {
+    "bytes": 142627,
+    "sha256": "f624828771b3e0a9b23d449f86b2ae8ecc92cb45a57b78c6d347a7ba0da2f1e3"
+  },
+  "runs/Drone_44/lhs_baseline_590103.json": {
+    "bytes": 814,
+    "sha256": "1d63759700353689394409add487b7e0f7dcdc9878e365302eb99403ea740dae"
+  },
+  "runs/Drone_44/lhs_baseline_590103.npz": {
+    "bytes": 142150,
+    "sha256": "148163b0349f7087bf68470f263c6938ae196d7f3903b4a56d56ab497d51b3e1"
+  },
+  "runs/Drone_44/nominal_neighborhood_590101.json": {
+    "bytes": 823,
+    "sha256": "fa52dedecf7d94180befff1f883c7ae3148ded5272c28c749d3f0d4d04be9266"
+  },
+  "runs/Drone_44/nominal_neighborhood_590101.npz": {
+    "bytes": 143041,
+    "sha256": "d72c4644ee3c4e78464dc353d76959a59fcf2dc541922b4a7a0ee5c208956577"
+  },
+  "runs/Drone_44/nominal_neighborhood_590102.json": {
+    "bytes": 824,
+    "sha256": "5dfad72df1415b3ddfe0af62ed7bc583d15d4c35d0fc195c869dabfb0fb0898d"
+  },
+  "runs/Drone_44/nominal_neighborhood_590102.npz": {
+    "bytes": 142639,
+    "sha256": "9209c9012baded424cb4f5d7eb02a2227e6c9f33515b83612b37a781144ef61f"
+  },
+  "runs/Drone_44/nominal_neighborhood_590103.json": {
+    "bytes": 823,
+    "sha256": "f9d7296442e8d559407b0e925d4d2f8acb1e8cb94ce4140ee1982c975bb2711d"
+  },
+  "runs/Drone_44/nominal_neighborhood_590103.npz": {
+    "bytes": 142690,
+    "sha256": "d0eee2203170962a1120e3568a8cd90d637f7013015b6439b9153118ce89711f"
+  },
+  "runs/Drone_44/obl_baseline_590101.json": {
+    "bytes": 815,
+    "sha256": "0eb87651c6f333b8ea39cb535853fdf6bbb46a8facbd942507e1672a54ee619e"
+  },
+  "runs/Drone_44/obl_baseline_590101.npz": {
+    "bytes": 146523,
+    "sha256": "6b534571c1abc62232aff866165fe64681bcf8fd3735846ca31a6da7d362eb44"
+  },
+  "runs/Drone_44/obl_baseline_590102.json": {
+    "bytes": 812,
+    "sha256": "b216218926db196d49b7a14d73cd0bddebb308fb02279e443e350765fd52fe9f"
+  },
+  "runs/Drone_44/obl_baseline_590102.npz": {
+    "bytes": 146964,
+    "sha256": "95576fd03ad4926290e88357e695c0cd81dd25ed44320c0214e19a0ef5fae1f3"
+  },
+  "runs/Drone_44/obl_baseline_590103.json": {
+    "bytes": 817,
+    "sha256": "c1469122ceff9c4957796b33470ea62d0a98e0d9a9a65ed16f93d04730201f91"
+  },
+  "runs/Drone_44/obl_baseline_590103.npz": {
+    "bytes": 146381,
+    "sha256": "7e2213f4a245df695be181de37c33227727e95e5bdad3d8318cc6a55c4bc8c82"
+  },
+  "runs/Drone_44/random_baseline_590101.json": {
+    "bytes": 820,
+    "sha256": "6d019cd08c69d207dbe8cb24f1897a65f3b088cae8198a88af93683de0563245"
+  },
+  "runs/Drone_44/random_baseline_590101.npz": {
+    "bytes": 142737,
+    "sha256": "6364c9185ba7a245d0477abce163924b43b8dc0d0931bdbca6df60be9375f782"
+  },
+  "runs/Drone_44/random_baseline_590102.json": {
+    "bytes": 822,
+    "sha256": "92bce87758db2792d1767bc140572fd2dadc1fd55a8f2abf5428e21c7e4048cc"
+  },
+  "runs/Drone_44/random_baseline_590102.npz": {
+    "bytes": 142004,
+    "sha256": "fd38890a3ea5f4e0b17ef569adf285e1b171a831c4d44a8cd8252cb9e6210a7c"
+  },
+  "runs/Drone_44/random_baseline_590103.json": {
+    "bytes": 816,
+    "sha256": "c822e44650d7b28683c36d8c0680e11d1b9b101c09a94a4963e2777730dac2b1"
+  },
+  "runs/Drone_44/random_baseline_590103.npz": {
+    "bytes": 142095,
+    "sha256": "7235755ca362f229aaf48ec2b4648ee4a76571247cdf10cf632d94ca64a96292"
+  },
+  "runs/Drone_45/chaotic_baseline_590101.json": {
+    "bytes": 803,
+    "sha256": "b27b21b10e0482d33af0d5fa25e1c6c0ee56b02a7fa003b6f57a79c3004b53d5"
+  },
+  "runs/Drone_45/chaotic_baseline_590101.npz": {
+    "bytes": 142233,
+    "sha256": "66b3fd03f7e080785e5c14cc278aeb633a03e486c3dd0031a6cadbd4c3f0b8a9"
+  },
+  "runs/Drone_45/chaotic_baseline_590102.json": {
+    "bytes": 803,
+    "sha256": "8c4150fa121a16492082b00b31c31add2736876b32dd3130d43481a06e711583"
+  },
+  "runs/Drone_45/chaotic_baseline_590102.npz": {
+    "bytes": 143020,
+    "sha256": "7c9d4fa3973adabf14b464e4f688e51822e745f36b487c3ae9cd6d33e5fc70d1"
+  },
+  "runs/Drone_45/chaotic_baseline_590103.json": {
+    "bytes": 789,
+    "sha256": "08804ed5f7361122715641bd2e79157aebb278a72d42667e37bd5b30315a00ce"
+  },
+  "runs/Drone_45/chaotic_baseline_590103.npz": {
+    "bytes": 141832,
+    "sha256": "5cd2ddf0ebd89299a967f66c9d15991a9ca7b9116a321c11b3ce88166b05197b"
+  },
+  "runs/Drone_45/lhs_baseline_590101.json": {
+    "bytes": 801,
+    "sha256": "d43309145ca3d1457f8dbd0eefdc8d7a20eff56fbbcb93ad021f506f15a46671"
+  },
+  "runs/Drone_45/lhs_baseline_590101.npz": {
+    "bytes": 143117,
+    "sha256": "7867ba6315de1d8bd1678be05723b11715d0dadb89fa12e87ad82674a062250a"
+  },
+  "runs/Drone_45/lhs_baseline_590102.json": {
+    "bytes": 800,
+    "sha256": "932e174c76611e9f07838a51503d815314facfe548d4d35829999e2f65def2b9"
+  },
+  "runs/Drone_45/lhs_baseline_590102.npz": {
+    "bytes": 142439,
+    "sha256": "171f8317b87a6e954ac21deb134e77ab2581f363cd1cb02f08fa266a75df5cd7"
+  },
+  "runs/Drone_45/lhs_baseline_590103.json": {
+    "bytes": 807,
+    "sha256": "69b6106dfd4e57909d133a16d1d4b48ba6d620d92904a3ffb92ba9dc7d07969b"
+  },
+  "runs/Drone_45/lhs_baseline_590103.npz": {
+    "bytes": 141673,
+    "sha256": "0171a4a33c97dc3fd1a8212d068f7433f82cb6bc33682074639907da67d773be"
+  },
+  "runs/Drone_45/nominal_neighborhood_590101.json": {
+    "bytes": 807,
+    "sha256": "5a9612e318b169c9f01ec4f488242bc7ef09d11f38c6c7188f2fb3516339bff4"
+  },
+  "runs/Drone_45/nominal_neighborhood_590101.npz": {
+    "bytes": 143032,
+    "sha256": "4550aa9e0326bdf9b1841a05f0cbbbf7c2df309baa882d3f2049145e9514e838"
+  },
+  "runs/Drone_45/nominal_neighborhood_590102.json": {
+    "bytes": 790,
+    "sha256": "23c27366d01dd527812ede8471828fb1fa2194ecffa3d21b24a4b0b0136e0321"
+  },
+  "runs/Drone_45/nominal_neighborhood_590102.npz": {
+    "bytes": 141003,
+    "sha256": "80592e1725808e1e9784afbdbfe66d7d206d0712d345c37abcb7677b7634c43f"
+  },
+  "runs/Drone_45/nominal_neighborhood_590103.json": {
+    "bytes": 792,
+    "sha256": "548c6ec9d86dcbc369b0f53cc9d41246f6b5127aa9975150b58f351add6213b5"
+  },
+  "runs/Drone_45/nominal_neighborhood_590103.npz": {
+    "bytes": 142411,
+    "sha256": "d69cb84cd4bd20d5303a02863194a8645a33a1968fc65ee71ef7b272e2b3983d"
+  },
+  "runs/Drone_45/obl_baseline_590101.json": {
+    "bytes": 806,
+    "sha256": "53da69362e6c88f94a9480969a16746457d5dc4b543bfbd09878e4e92cd5bbd5"
+  },
+  "runs/Drone_45/obl_baseline_590101.npz": {
+    "bytes": 145894,
+    "sha256": "8708e2ee23c54d2ce98ce361cab4ccb5f9a42cec5d75ecf9e4031a3f25f53b30"
+  },
+  "runs/Drone_45/obl_baseline_590102.json": {
+    "bytes": 793,
+    "sha256": "76b8b55284ef0411cec0880fe15f0b8f70ca26eff20407fd557fdb27105b6523"
+  },
+  "runs/Drone_45/obl_baseline_590102.npz": {
+    "bytes": 146992,
+    "sha256": "99349700ac03b4d0038b23064b468ea07deaad39157e423d83e4fe45f0cceac5"
+  },
+  "runs/Drone_45/obl_baseline_590103.json": {
+    "bytes": 802,
+    "sha256": "67575d3f18902d4b1d94ba78926ca132171edbfb0003b8ff1e88d90050c3cbe8"
+  },
+  "runs/Drone_45/obl_baseline_590103.npz": {
+    "bytes": 146206,
+    "sha256": "9c4be725c9367bddff6e4e293cf816f71cadd5a72411c3f29fc122b621635640"
+  },
+  "runs/Drone_45/random_baseline_590101.json": {
+    "bytes": 808,
+    "sha256": "91120c13f54e222f804978110e40a85d071704697c58f33d670172db1c481208"
+  },
+  "runs/Drone_45/random_baseline_590101.npz": {
+    "bytes": 141385,
+    "sha256": "bd396aa583aba3c6582e128d72973fa87e7ec7d0a10894583921e64757ec2d77"
+  },
+  "runs/Drone_45/random_baseline_590102.json": {
+    "bytes": 806,
+    "sha256": "3034e0b892e3587f01da2dbf8739941e0a90ad6f80d356a14443364a8ea5c725"
+  },
+  "runs/Drone_45/random_baseline_590102.npz": {
+    "bytes": 142884,
+    "sha256": "eafec7cdc53c0eebcbea7356b25812679825885fd08528eebe442e79afe9be2a"
+  },
+  "runs/Drone_45/random_baseline_590103.json": {
+    "bytes": 806,
+    "sha256": "265f4e76457a18e12d712c305cf7ac49fc98a00f2283f2fefda6bb41b2e06638"
+  },
+  "runs/Drone_45/random_baseline_590103.npz": {
+    "bytes": 141760,
+    "sha256": "32c428bcdab1548682a2cc68ea7d5fb58cc7b06893bb3ee50efb8c6df396b26d"
+  },
+  "runs/Drone_46/chaotic_baseline_590101.json": {
+    "bytes": 818,
+    "sha256": "1e170c6f8576aad440499e60874db236d095c58b936b2c4066dd4a501616a4ce"
+  },
+  "runs/Drone_46/chaotic_baseline_590101.npz": {
+    "bytes": 142521,
+    "sha256": "b37f944ca7fb00fdeda9565c9e518d8d4acfdfb1e3e2f05f63b394e3c4b84fb9"
+  },
+  "runs/Drone_46/chaotic_baseline_590102.json": {
+    "bytes": 803,
+    "sha256": "641392d3613aa9727646f59a9b879b94fec0aefdb23aaea762510fcc9e2e2460"
+  },
+  "runs/Drone_46/chaotic_baseline_590102.npz": {
+    "bytes": 142946,
+    "sha256": "7a2021de61c599da470605b1e171d591f68768c4117c3e85cb74896bf803b8da"
+  },
+  "runs/Drone_46/chaotic_baseline_590103.json": {
+    "bytes": 791,
+    "sha256": "f3d448c511e99a25281fc8d965aaeff40e9992f18b68336c1d17489ca423fed7"
+  },
+  "runs/Drone_46/chaotic_baseline_590103.npz": {
+    "bytes": 141986,
+    "sha256": "670e15fb46d96e16d2906915cd3d7e90e570dedd9c4a03040056a15bbd59cb77"
+  },
+  "runs/Drone_46/lhs_baseline_590101.json": {
+    "bytes": 802,
+    "sha256": "e1c5d4d72bb9c322136e115cc3c8a9921710b910ce5fba688bd64332d4278d8c"
+  },
+  "runs/Drone_46/lhs_baseline_590101.npz": {
+    "bytes": 142940,
+    "sha256": "28ce73558193552eb5f7f0620719120f1ba0d982d8776a4dfd5bd7958edd6341"
+  },
+  "runs/Drone_46/lhs_baseline_590102.json": {
+    "bytes": 817,
+    "sha256": "deea6d23b6c72040487154d2ef33c07d9a08b208e810318bb6cc93b622e30b8e"
+  },
+  "runs/Drone_46/lhs_baseline_590102.npz": {
+    "bytes": 142721,
+    "sha256": "fb726afe1841e756cd2151df75babe48145a00014fbd93701b4d474ac4daaf41"
+  },
+  "runs/Drone_46/lhs_baseline_590103.json": {
+    "bytes": 813,
+    "sha256": "c6154ac01847bc73eba02c913823029f33a160cdea7d6075707e3b2cd3e5beb7"
+  },
+  "runs/Drone_46/lhs_baseline_590103.npz": {
+    "bytes": 142172,
+    "sha256": "94ed9f1cc9b1f1e28def9d89c20096b27c1ebd2d92d9f23e6d6bd383fc57aaf1"
+  },
+  "runs/Drone_46/nominal_neighborhood_590101.json": {
+    "bytes": 823,
+    "sha256": "47d15eec3120465d5b978e54d13e5e4fcf198cdb2202b040e8cd513be8ccc02a"
+  },
+  "runs/Drone_46/nominal_neighborhood_590101.npz": {
+    "bytes": 142942,
+    "sha256": "cbaa4d9725f4508812e341898d889d7fb4003c24eb490eca874899f07235f2ec"
+  },
+  "runs/Drone_46/nominal_neighborhood_590102.json": {
+    "bytes": 810,
+    "sha256": "b3ff311d755b286965739d4911517f8eff5ee46182bf5d9a30407f437ed0d64f"
+  },
+  "runs/Drone_46/nominal_neighborhood_590102.npz": {
+    "bytes": 142815,
+    "sha256": "58262ea483ca1117681b108649a20e6887e12cb104dcce74abaeba1fd9857265"
+  },
+  "runs/Drone_46/nominal_neighborhood_590103.json": {
+    "bytes": 808,
+    "sha256": "94bba60073cd063794f276802b5c9a17fecfff9fd02e84c088b8325f2a4b84b8"
+  },
+  "runs/Drone_46/nominal_neighborhood_590103.npz": {
+    "bytes": 142081,
+    "sha256": "fe58377eb5b56d2814e4ee344765c3980fc9d649c8ccc7bcc4af201e5b21e282"
+  },
+  "runs/Drone_46/obl_baseline_590101.json": {
+    "bytes": 816,
+    "sha256": "e8c3ff6bd0afdfe90bf5d7612b11877a8595ba5694dc137868c54bb07390a414"
+  },
+  "runs/Drone_46/obl_baseline_590101.npz": {
+    "bytes": 146852,
+    "sha256": "cf743ec321802950bcddc73e1bad3830191c0a2d2047ebdb84ab12fb5accfc50"
+  },
+  "runs/Drone_46/obl_baseline_590102.json": {
+    "bytes": 801,
+    "sha256": "ebff793500afd3b3eac8a4acfb48855436e2f80ce8b9cd0f436bcba58cade3fa"
+  },
+  "runs/Drone_46/obl_baseline_590102.npz": {
+    "bytes": 146662,
+    "sha256": "585474909c6922c37016efd20fedfe139bdeb51c1c090a3b38b2f9c283fa4273"
+  },
+  "runs/Drone_46/obl_baseline_590103.json": {
+    "bytes": 799,
+    "sha256": "b3dcfa4db24b6781dca3e82b129ba8d21c59020e1e1c608011297a255bcf1d91"
+  },
+  "runs/Drone_46/obl_baseline_590103.npz": {
+    "bytes": 146260,
+    "sha256": "945042eba73e76b07a34d8a6a7a5833fb708f596d6aab75dd181f08571e9882a"
+  },
+  "runs/Drone_46/random_baseline_590101.json": {
+    "bytes": 802,
+    "sha256": "b01097c2f01cafa86f49356074b816f02a5511726f2dff9ac6361d38c9ca9b80"
+  },
+  "runs/Drone_46/random_baseline_590101.npz": {
+    "bytes": 142371,
+    "sha256": "3734a101103b586b14529f95f164856f41292a058d980cb609e27848ab6c1d7c"
+  },
+  "runs/Drone_46/random_baseline_590102.json": {
+    "bytes": 802,
+    "sha256": "79207e6032516f34140eba494e418e27d4a9137c8af7f4ca21ddc0bbb065b718"
+  },
+  "runs/Drone_46/random_baseline_590102.npz": {
+    "bytes": 142876,
+    "sha256": "5b12b687bf358192c8f5a5e01a47bcf3d36d9a8c93d31b0dfe8258946ccc0be7"
+  },
+  "runs/Drone_46/random_baseline_590103.json": {
+    "bytes": 803,
+    "sha256": "52d0a536b76416e3638cd406ba27d957ff10593e16b5e3c83af67832d113c6e1"
+  },
+  "runs/Drone_46/random_baseline_590103.npz": {
+    "bytes": 142459,
+    "sha256": "8b64ff734aa0a948b25536938a1fbb45a36e4293a45ea5bce21e0d80bbf19431"
+  },
+  "runs/Drone_47/chaotic_baseline_590101.json": {
+    "bytes": 821,
+    "sha256": "4816ea691a7acc894b744c3970eae42bc94d5097377b190c0a5c15681f79de39"
+  },
+  "runs/Drone_47/chaotic_baseline_590101.npz": {
+    "bytes": 142476,
+    "sha256": "4bf633f312f635c2fad01e726014bbd65be6a737ce4a6432ae34a7082bce4070"
+  },
+  "runs/Drone_47/chaotic_baseline_590102.json": {
+    "bytes": 824,
+    "sha256": "d4321022a4310dc242fbdeb1e4fe2be0925eab076a67374fd863159d8e9c2ecf"
+  },
+  "runs/Drone_47/chaotic_baseline_590102.npz": {
+    "bytes": 143105,
+    "sha256": "235757d42b5d4ede5ce39c6e4a65335ba7c7e3c4c49120e51ebf19ec6e0a4a9d"
+  },
+  "runs/Drone_47/chaotic_baseline_590103.json": {
+    "bytes": 789,
+    "sha256": "e17abaf035c99555416d5d4edc039d4fcbd735e03d74f7cc9e387e1349c90413"
+  },
+  "runs/Drone_47/chaotic_baseline_590103.npz": {
+    "bytes": 141571,
+    "sha256": "c5dbda07a3f12ca173c5ec62c6d494e6fa62b4baac59d7d54bd9ed7be8677e47"
+  },
+  "runs/Drone_47/lhs_baseline_590101.json": {
+    "bytes": 816,
+    "sha256": "107b2aeb7c64dbe8eedb3e4711bc45e1a5ed35c18ff2297021ad5757c68a77e6"
+  },
+  "runs/Drone_47/lhs_baseline_590101.npz": {
+    "bytes": 142897,
+    "sha256": "e1130bf760d49381e8b378cbd7de2142c795d14110456a6ead7de209e20d08ed"
+  },
+  "runs/Drone_47/lhs_baseline_590102.json": {
+    "bytes": 815,
+    "sha256": "28411e61cf238f41f3587af57347585d38c8d4c4509d8495f7bcbf586c60cca6"
+  },
+  "runs/Drone_47/lhs_baseline_590102.npz": {
+    "bytes": 142883,
+    "sha256": "f943f4345eb09a686635ae1f62921ffb456e3d4566c4dd94c37b3998b1d67784"
+  },
+  "runs/Drone_47/lhs_baseline_590103.json": {
+    "bytes": 804,
+    "sha256": "88349413fcc077bc52a4ca30bd460a85b92be4f3dcef32601f5005a70399c1f9"
+  },
+  "runs/Drone_47/lhs_baseline_590103.npz": {
+    "bytes": 142958,
+    "sha256": "e6db6b18b67adb8b7a6f11f290442d96e8feb2adeb4009208ba4f8e56730a125"
+  },
+  "runs/Drone_47/nominal_neighborhood_590101.json": {
+    "bytes": 826,
+    "sha256": "fe72ed079f8922f659d97a2ebabe5b9beee4c25080ab89cf2e105a04ac60ace5"
+  },
+  "runs/Drone_47/nominal_neighborhood_590101.npz": {
+    "bytes": 142918,
+    "sha256": "3ce828bd0c1b814b2d709c573bb3220282731fe04f49586bb7a942b4eca11fc4"
+  },
+  "runs/Drone_47/nominal_neighborhood_590102.json": {
+    "bytes": 821,
+    "sha256": "9af1e19d067a0f7a0b66270341dae4951741d84ff6fa856eb381334476ee205f"
+  },
+  "runs/Drone_47/nominal_neighborhood_590102.npz": {
+    "bytes": 142416,
+    "sha256": "8a3bf8977739ed2d01a03f7c374b9f88830103b4c9b738f4aae09dfee13964c7"
+  },
+  "runs/Drone_47/nominal_neighborhood_590103.json": {
+    "bytes": 825,
+    "sha256": "5e04ded3de98d322e839bbfa72742eedda67f03fa87eaa36152d14839bc3a146"
+  },
+  "runs/Drone_47/nominal_neighborhood_590103.npz": {
+    "bytes": 142939,
+    "sha256": "2f7d8c129f6b0a651c28f76b42e884e1d63dceb258a5a7bf21a70ec057be4e83"
+  },
+  "runs/Drone_47/obl_baseline_590101.json": {
+    "bytes": 817,
+    "sha256": "53c4e72f1d1ff339cbf82edeeea0e17b632f96f9dd653ada0e7a7cd817352822"
+  },
+  "runs/Drone_47/obl_baseline_590101.npz": {
+    "bytes": 145241,
+    "sha256": "93b424bda644bf2edc0f0a682d3324e2e41eba9aeddc75f09009e979e0661780"
+  },
+  "runs/Drone_47/obl_baseline_590102.json": {
+    "bytes": 813,
+    "sha256": "c677a441b6558055a7e43f627b893734e1369d4203b95057155c3b6b85f65e8d"
+  },
+  "runs/Drone_47/obl_baseline_590102.npz": {
+    "bytes": 146526,
+    "sha256": "e0a03c1e98590d9996232375d51691a31b22f7ba6e2acfb52ea8203220a0266a"
+  },
+  "runs/Drone_47/obl_baseline_590103.json": {
+    "bytes": 815,
+    "sha256": "054b3511dd9ed1182e306c76750f4777dcc2de2b812b8e6b66ec73d0404acf71"
+  },
+  "runs/Drone_47/obl_baseline_590103.npz": {
+    "bytes": 146678,
+    "sha256": "4b8a27a971b168c3e25abca1b941393f7de0b149fff4cb8bc116193cb1414fb0"
+  },
+  "runs/Drone_47/random_baseline_590101.json": {
+    "bytes": 818,
+    "sha256": "4280d2d81db2ad51840f47225edd2a3b4533fdedae7f65cd28c12c903c909e45"
+  },
+  "runs/Drone_47/random_baseline_590101.npz": {
+    "bytes": 141545,
+    "sha256": "4d3efcb879cd417897188589eb2201a512b77e4e627120eefbbd73867072c780"
+  },
+  "runs/Drone_47/random_baseline_590102.json": {
+    "bytes": 808,
+    "sha256": "f47c3c53d64dd82b9254c05d2879b637ab3fd94cf1f3e9a6481aa2f23514f51a"
+  },
+  "runs/Drone_47/random_baseline_590102.npz": {
+    "bytes": 142795,
+    "sha256": "cb78dfa4d03d7fe47cc3346cc5e09453868b915d8314a9413c2e2d1828c87eb4"
+  },
+  "runs/Drone_47/random_baseline_590103.json": {
+    "bytes": 792,
+    "sha256": "caf67f0cc721affeed3f3f95c82b8145d2102595f6f9cee8d9e3c0a1682f934d"
+  },
+  "runs/Drone_47/random_baseline_590103.npz": {
+    "bytes": 142711,
+    "sha256": "960851dcccc31ac497d160f0ef3ddd2c87612c8b8898e29a03d51c712ab74754"
+  },
+  "runs/Drone_48/chaotic_baseline_590101.json": {
+    "bytes": 804,
+    "sha256": "85f57bde7e22fc76b3305c61d25e4f823b59717f6ff876dcc68cdaa06e9f2b86"
+  },
+  "runs/Drone_48/chaotic_baseline_590101.npz": {
+    "bytes": 142776,
+    "sha256": "a0cb25c02b3400a193a50e1802d828b530897defc3090f2d01f195aad03efcb9"
+  },
+  "runs/Drone_48/chaotic_baseline_590102.json": {
+    "bytes": 807,
+    "sha256": "29c2684e50d6dcc9b332874241905d5587c895266d28f35a1bf3d307c0794217"
+  },
+  "runs/Drone_48/chaotic_baseline_590102.npz": {
+    "bytes": 143121,
+    "sha256": "4c8175c41cc836692fa0a8a370d614a4b426193f2d473cdd76a972adf4599146"
+  },
+  "runs/Drone_48/chaotic_baseline_590103.json": {
+    "bytes": 803,
+    "sha256": "8801c8511a3bb72382c70d54ff831ec5389efba3d39b980d32f17a8ec5ccfce9"
+  },
+  "runs/Drone_48/chaotic_baseline_590103.npz": {
+    "bytes": 141743,
+    "sha256": "e61ad1dcd10b6ba94974ced47d21ff5be02e877c2262bbf6d92496973821ae3e"
+  },
+  "runs/Drone_48/lhs_baseline_590101.json": {
+    "bytes": 801,
+    "sha256": "5bffe7b4bc1df20ead6de74415c803232906632fbd4a67f95fe4df7475cf901e"
+  },
+  "runs/Drone_48/lhs_baseline_590101.npz": {
+    "bytes": 142551,
+    "sha256": "b04e01d7e3c4170df31c3a437b8627da7f7b28405e3e98a5516331cdcc78e65e"
+  },
+  "runs/Drone_48/lhs_baseline_590102.json": {
+    "bytes": 803,
+    "sha256": "44eee8e23af8419a0945d82eb82580ad7861d4bbe7369731f57301c3f936510a"
+  },
+  "runs/Drone_48/lhs_baseline_590102.npz": {
+    "bytes": 143114,
+    "sha256": "2a812a76afef1297ff3f74076a2ba6adbe4f41b7ba907bd5ce4332781b62dd4c"
+  },
+  "runs/Drone_48/lhs_baseline_590103.json": {
+    "bytes": 802,
+    "sha256": "81f5eb005ac0e9f29af58b698d7ec2981a1872c611e9cfa378b4b0f598ac5376"
+  },
+  "runs/Drone_48/lhs_baseline_590103.npz": {
+    "bytes": 142083,
+    "sha256": "7d5f95e85e717c945f1930f44849f07bf6b1f25a465d4dbd651d000b1ef34962"
+  },
+  "runs/Drone_48/nominal_neighborhood_590101.json": {
+    "bytes": 806,
+    "sha256": "427f69e911e8584d7846b2aa955c1f39fad01fb4c16fd67530d32d85f68dc6a2"
+  },
+  "runs/Drone_48/nominal_neighborhood_590101.npz": {
+    "bytes": 141921,
+    "sha256": "fcb729b89f18471871c534a41c5bd7996fecc94930ec7474c4ec1af1b451ec22"
+  },
+  "runs/Drone_48/nominal_neighborhood_590102.json": {
+    "bytes": 808,
+    "sha256": "e3248ac52bb1b5c0e27d9d4b5c535065c3b5811541508079a53daf60c9964433"
+  },
+  "runs/Drone_48/nominal_neighborhood_590102.npz": {
+    "bytes": 142823,
+    "sha256": "c0fd3003b8d3c3f3560aafdd7a57a5bee0060bbbe58db89712fa7cd152f11b4c"
+  },
+  "runs/Drone_48/nominal_neighborhood_590103.json": {
+    "bytes": 822,
+    "sha256": "006fa40847e231a7374a7437e5cc5a333602f1b62a135dbb31eefb63864aa69b"
+  },
+  "runs/Drone_48/nominal_neighborhood_590103.npz": {
+    "bytes": 142395,
+    "sha256": "ed03e8a4e62b6d1789444f460e90c4f5627dee1c8af9d216b3fa412b55380e49"
+  },
+  "runs/Drone_48/obl_baseline_590101.json": {
+    "bytes": 806,
+    "sha256": "f97dfe10871e58ca075d87d654402a90b8a99652c5a6d8495f67bf4bf6a0fe6e"
+  },
+  "runs/Drone_48/obl_baseline_590101.npz": {
+    "bytes": 146560,
+    "sha256": "80d3e9162c3b60f62982f91b89031f7cd43967f9d949ce69777f6c461c87d56a"
+  },
+  "runs/Drone_48/obl_baseline_590102.json": {
+    "bytes": 803,
+    "sha256": "df738fa56b7718bd7e1032f4a497ae9e6cd085af4b8c0519e1aa6c51d6d65d59"
+  },
+  "runs/Drone_48/obl_baseline_590102.npz": {
+    "bytes": 146674,
+    "sha256": "e1419a0467ef451f5fcd678ef02c8597573050e0e6f8dc9c38913d17e2f5f1ac"
+  },
+  "runs/Drone_48/obl_baseline_590103.json": {
+    "bytes": 803,
+    "sha256": "99b817fafb5caf8f5a13f14d8d7022944c8fcd7cf539cfab13ac3561a0dbc4c8"
+  },
+  "runs/Drone_48/obl_baseline_590103.npz": {
+    "bytes": 145922,
+    "sha256": "466460994a68fea7d2b32d0c7a7b33c458469c9424f6748eb9010a440358ba48"
+  },
+  "runs/Drone_48/random_baseline_590101.json": {
+    "bytes": 791,
+    "sha256": "4b504b8f7342e01299366edbc782d50adcf9991e0b2fdd4561d2bfde551c99ff"
+  },
+  "runs/Drone_48/random_baseline_590101.npz": {
+    "bytes": 141723,
+    "sha256": "1752a0235493415c788dfc7c5ab764f14b40334eeac35a356d3a81e4cd11fe21"
+  },
+  "runs/Drone_48/random_baseline_590102.json": {
+    "bytes": 788,
+    "sha256": "4d85b135a7cca9e54fabfaf1fd6fe31673612008abc5b69d93456dfe6ab64218"
+  },
+  "runs/Drone_48/random_baseline_590102.npz": {
+    "bytes": 142575,
+    "sha256": "269fc1448a7a57a20911a0ff558b170500eefcc2d31be7fe6135fd6bd879b856"
+  },
+  "runs/Drone_48/random_baseline_590103.json": {
+    "bytes": 807,
+    "sha256": "6f83c82b0e52afc1061395c7030f475f5c0e1c4354ae0f50e0faa3333e7d5233"
+  },
+  "runs/Drone_48/random_baseline_590103.npz": {
+    "bytes": 142004,
+    "sha256": "b2b290075ce7ece86077ce790b46966a4091ce4cecb89444084df5ff2ebcdd4b"
+  },
+  "runs/Drone_49/chaotic_baseline_590101.json": {
+    "bytes": 805,
+    "sha256": "c6783a2abefb5f8fd27c2b06d836257b27c8f4bf1dc239242a230e36b7921fa8"
+  },
+  "runs/Drone_49/chaotic_baseline_590101.npz": {
+    "bytes": 141588,
+    "sha256": "4432519585c42b7dbdbc1be7885ad45fe0d4a64e2e9c631d367129d0a0d2775a"
+  },
+  "runs/Drone_49/chaotic_baseline_590102.json": {
+    "bytes": 804,
+    "sha256": "88a71eb3e757d9f01d3fc6c3275db421e3462c2aa9a1f711be643614e8e094fa"
+  },
+  "runs/Drone_49/chaotic_baseline_590102.npz": {
+    "bytes": 142672,
+    "sha256": "5379f58c8890899ad4410399c6e2ed98c8d86598274e84e11a3a13dfd2620afa"
+  },
+  "runs/Drone_49/chaotic_baseline_590103.json": {
+    "bytes": 804,
+    "sha256": "cb6413c04c2435b3f6a4daafcc12c92f0e3da7d53bb774f0c3d933652f7d9fbb"
+  },
+  "runs/Drone_49/chaotic_baseline_590103.npz": {
+    "bytes": 142023,
+    "sha256": "62121f8880a47e96c459958e7b10beb4bce3c330de09747c6b3b770d18dd560b"
+  },
+  "runs/Drone_49/lhs_baseline_590101.json": {
+    "bytes": 803,
+    "sha256": "3801c5f126ea21bd0a6749e3f15b0f19085ba290ed4378b0388cba11118be140"
+  },
+  "runs/Drone_49/lhs_baseline_590101.npz": {
+    "bytes": 142939,
+    "sha256": "21627ed52808c18b57ec5d1f460eb3f21b4719c50bb1ae55475724529efeec09"
+  },
+  "runs/Drone_49/lhs_baseline_590102.json": {
+    "bytes": 801,
+    "sha256": "68d8dbea93a07c397b45583f0b68827a09e6621fee1b485392d96e1fb798122e"
+  },
+  "runs/Drone_49/lhs_baseline_590102.npz": {
+    "bytes": 142134,
+    "sha256": "56367fab92cef82d522d3058381a440b3f85a9461e735bd8ff4ca5f1f0c4bff4"
+  },
+  "runs/Drone_49/lhs_baseline_590103.json": {
+    "bytes": 800,
+    "sha256": "bb7a15971dcd463523049f2d2d5269f43e190e86cb717f05a8d3be108071d3dc"
+  },
+  "runs/Drone_49/lhs_baseline_590103.npz": {
+    "bytes": 142969,
+    "sha256": "8df04436dde6e850e634b27b836a75e463d70f58e4944e30d1f78ce5dd60f97a"
+  },
+  "runs/Drone_49/nominal_neighborhood_590101.json": {
+    "bytes": 808,
+    "sha256": "03f276ac2e4cc69722fda37d1650bffd91fb8680f29a9732d663329b1f5dce5b"
+  },
+  "runs/Drone_49/nominal_neighborhood_590101.npz": {
+    "bytes": 142542,
+    "sha256": "e4f00e2640cddbe11f8b3af5926e4c4a3b739cf805d24c392ac37da5a4807589"
+  },
+  "runs/Drone_49/nominal_neighborhood_590102.json": {
+    "bytes": 810,
+    "sha256": "e23db90cb87858fda9fd4c948a42ae9e34dfa0b8d4a744145c37bfc741d81865"
+  },
+  "runs/Drone_49/nominal_neighborhood_590102.npz": {
+    "bytes": 142501,
+    "sha256": "2e1f44dd4432d430a5e0a690e7468ec8a6ed3d5d53f77d7cbb296f52bccef159"
+  },
+  "runs/Drone_49/nominal_neighborhood_590103.json": {
+    "bytes": 809,
+    "sha256": "ed27521bf78844da646c8db98f9fa9dfbfe2885ce7b9b4bada153aecf8ebcbf0"
+  },
+  "runs/Drone_49/nominal_neighborhood_590103.npz": {
+    "bytes": 142676,
+    "sha256": "515cd2d4bd25957d42c150c6721febfc57efcb37e3de04b66fb76ecdc24de44b"
+  },
+  "runs/Drone_49/obl_baseline_590101.json": {
+    "bytes": 802,
+    "sha256": "d615da50d3f119e422feaf1c1aa468668fe1e095b449e154717e8132353e688f"
+  },
+  "runs/Drone_49/obl_baseline_590101.npz": {
+    "bytes": 146731,
+    "sha256": "d1d30c2d34ca7f6807706dbf33116d4285aebc0469b1eeac8ea61ea77064e20a"
+  },
+  "runs/Drone_49/obl_baseline_590102.json": {
+    "bytes": 802,
+    "sha256": "1ed5eb24f9b40bb75ae0c6f1dc0495c212a79840c1bae99aa1e73132a063fbec"
+  },
+  "runs/Drone_49/obl_baseline_590102.npz": {
+    "bytes": 146791,
+    "sha256": "b811c1b95ad30b4fd691ecc9937a70749b8ac895657be13df81f68dfe739c7a9"
+  },
+  "runs/Drone_49/obl_baseline_590103.json": {
+    "bytes": 806,
+    "sha256": "407b9346c666fb20e9a5400d607b80c85580bd756d3cbfb83c629e2ab518a704"
+  },
+  "runs/Drone_49/obl_baseline_590103.npz": {
+    "bytes": 146498,
+    "sha256": "da76e11c2b286ffdafa658eded766f2d10edfe68e43e7cc57a21238abd38b9a0"
+  },
+  "runs/Drone_49/random_baseline_590101.json": {
+    "bytes": 805,
+    "sha256": "969d165f0e0be072e25475d2dc47376ce2a573814df8c775a41e1831d3dc45d6"
+  },
+  "runs/Drone_49/random_baseline_590101.npz": {
+    "bytes": 142460,
+    "sha256": "d6a2a1a2eddd781ca459bea5c6bc2b7d056e074be145909f5828d59843300c6b"
+  },
+  "runs/Drone_49/random_baseline_590102.json": {
+    "bytes": 806,
+    "sha256": "4602305d5826d8f7a93b317a52bdb934e36ee024c24751d29c1eb6a984daa5ec"
+  },
+  "runs/Drone_49/random_baseline_590102.npz": {
+    "bytes": 142436,
+    "sha256": "4be3263943515c51ce395d6312e7f8bbfa2196a032fc99474f8c8ba78a383a69"
+  },
+  "runs/Drone_49/random_baseline_590103.json": {
+    "bytes": 805,
+    "sha256": "fe8b42ee1d1de9d22ac89b4422df2a61a0e205be8d6579eb7dbaed3fb7bfc172"
+  },
+  "runs/Drone_49/random_baseline_590103.npz": {
+    "bytes": 142626,
+    "sha256": "6ee49f3d9d6d2d084fbad78262077328e042a18258c234b8925dd38c57be1c8e"
+  },
+  "runs/Drone_50/chaotic_baseline_590101.json": {
+    "bytes": 804,
+    "sha256": "160693172ddeb787c4d8ad9a8c93bd9eaf02f1b3adb3824f4f2b94a9c88d470e"
+  },
+  "runs/Drone_50/chaotic_baseline_590101.npz": {
+    "bytes": 142134,
+    "sha256": "23aece92cd33e765af0ffd00fff8423046dd0a786124ed29a072cbb50668885b"
+  },
+  "runs/Drone_50/chaotic_baseline_590102.json": {
+    "bytes": 818,
+    "sha256": "5b29df65a6e6c244454f4b5f843839b1ccbbda9441ff6f39d7451b049d94c59d"
+  },
+  "runs/Drone_50/chaotic_baseline_590102.npz": {
+    "bytes": 142475,
+    "sha256": "10db91183d4af3ef1337859e1e155a5a6e0fdc748f9ecaae70b0e5eb0f4bc27c"
+  },
+  "runs/Drone_50/chaotic_baseline_590103.json": {
+    "bytes": 822,
+    "sha256": "7bf2080ff3a0bf3fb72ae34d52a7b14b04d12d42ae7e26a279a536a8008c5725"
+  },
+  "runs/Drone_50/chaotic_baseline_590103.npz": {
+    "bytes": 141507,
+    "sha256": "33eb898b770158754728d4650acaba8cef4efb96ef9f8eac78951a32d2db1b1a"
+  },
+  "runs/Drone_50/lhs_baseline_590101.json": {
+    "bytes": 804,
+    "sha256": "1b5aeff5b668c5cc409735baddcfa90c1f2ca6fc752f4e82980496d3e7863b58"
+  },
+  "runs/Drone_50/lhs_baseline_590101.npz": {
+    "bytes": 142597,
+    "sha256": "321654350efe84436d1b968d8ba23872db6e99eeea25406e7f96a76a9e82ec7e"
+  },
+  "runs/Drone_50/lhs_baseline_590102.json": {
+    "bytes": 813,
+    "sha256": "224d684ee89c18c88e4d448fc5caba296899c24870dff8d28640567997395cec"
+  },
+  "runs/Drone_50/lhs_baseline_590102.npz": {
+    "bytes": 142402,
+    "sha256": "3d251371ab998ce6235f103d5b9fcc6b4150deb06a5c3350845e6aa78fb83b14"
+  },
+  "runs/Drone_50/lhs_baseline_590103.json": {
+    "bytes": 820,
+    "sha256": "d34d60bd3347c1aa362810bc2dc6a59aceeb153b1b9d2a10b42d02729817d52a"
+  },
+  "runs/Drone_50/lhs_baseline_590103.npz": {
+    "bytes": 142230,
+    "sha256": "9bc0cdebcfc4eeb43e49f0e752cab4e7c8eed94127854e49d0ea8a8cf39d12e6"
+  },
+  "runs/Drone_50/nominal_neighborhood_590101.json": {
+    "bytes": 822,
+    "sha256": "45cf9d6c3947d72ac16e37be0660421b07dbdd1c6f310ab0cb4b56085dddc6d6"
+  },
+  "runs/Drone_50/nominal_neighborhood_590101.npz": {
+    "bytes": 142792,
+    "sha256": "416eb2b19e1ac30b9db2176acb914ce169cc9faf15c273210a7b2519cedef4d3"
+  },
+  "runs/Drone_50/nominal_neighborhood_590102.json": {
+    "bytes": 811,
+    "sha256": "72797767812f5edb3a5811458968c5244a216cf69bcdcff78dcac3310a69ce02"
+  },
+  "runs/Drone_50/nominal_neighborhood_590102.npz": {
+    "bytes": 142533,
+    "sha256": "b5247a7bd72ac50dff2cd2a286fb4167a6c0190b9703ab9d91c7efbb97925994"
+  },
+  "runs/Drone_50/nominal_neighborhood_590103.json": {
+    "bytes": 824,
+    "sha256": "b9b9809d9dfbfd4f132c01cfcfb6369f67315d920f469ba1d311d9821954fe89"
+  },
+  "runs/Drone_50/nominal_neighborhood_590103.npz": {
+    "bytes": 142374,
+    "sha256": "d960d5478fb8d5c5e256dfd2504264fed4ac47a3b86aca33faf1a0835048831b"
+  },
+  "runs/Drone_50/obl_baseline_590101.json": {
+    "bytes": 804,
+    "sha256": "c1ef1a09b6252f4acbcb50cf726b85b5b0b6e435e4ea1636ecd0206e67ec5aa3"
+  },
+  "runs/Drone_50/obl_baseline_590101.npz": {
+    "bytes": 146953,
+    "sha256": "19f600f9cfa10a9c363d93be034a21d13de681a796d54140700e7a27d1427f33"
+  },
+  "runs/Drone_50/obl_baseline_590102.json": {
+    "bytes": 817,
+    "sha256": "2ce62ec3d00679ac3531baeb0019b0edabf88cc38258134dfb483eaa8fbe77e4"
+  },
+  "runs/Drone_50/obl_baseline_590102.npz": {
+    "bytes": 146542,
+    "sha256": "b03a2f2c0227fcd94bf093b5791c2f9e1aaf2a07e95c7dd56b08bf8d37b7c99b"
+  },
+  "runs/Drone_50/obl_baseline_590103.json": {
+    "bytes": 817,
+    "sha256": "8a2f3b624bf8009f855f492c70d42aeaeea175989c8353bf37db82536a566e76"
+  },
+  "runs/Drone_50/obl_baseline_590103.npz": {
+    "bytes": 146407,
+    "sha256": "2f9083fd94fa369e7301e8b3c9d914433064daceaf3fee51d0bdc800f80d15f9"
+  },
+  "runs/Drone_50/random_baseline_590101.json": {
+    "bytes": 820,
+    "sha256": "b34ceb2b93aa66906aa44b64f0ba66ea1752e06dd09332e273c9fe1949b31147"
+  },
+  "runs/Drone_50/random_baseline_590101.npz": {
+    "bytes": 142857,
+    "sha256": "92fca9e1abfd50bf1b5f23a76db13d7413e21c1db8b1038c9784e6c65701450b"
+  },
+  "runs/Drone_50/random_baseline_590102.json": {
+    "bytes": 821,
+    "sha256": "3ebcea1dcec0464509fbeabc1817bcbae75ea94d4c772318e1717e276099f0c4"
+  },
+  "runs/Drone_50/random_baseline_590102.npz": {
+    "bytes": 142741,
+    "sha256": "ae5b78a97506d5fece147e06a9897c1c9265abf0ad2caa6b437b9abc3609bae1"
+  },
+  "runs/Drone_50/random_baseline_590103.json": {
+    "bytes": 806,
+    "sha256": "fda494aa85de59525ed0dac2d3f8009e2ddb87dfffc8a7828fd417c9cde45a25"
+  },
+  "runs/Drone_50/random_baseline_590103.npz": {
+    "bytes": 142643,
+    "sha256": "2c868a653f83db8662cf602dce6549ff58f25542adcb99bda9a7ff16206cbff4"
+  }
+}

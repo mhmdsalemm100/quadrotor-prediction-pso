@@ -1,0 +1,73 @@
+cohort,method,tolerance,passes,runs,status
+Drone_31-40,random,1.0,1,30,available
+Drone_31-40,random,1.05,15,30,available
+Drone_31-40,random,1.1,21,30,available
+Drone_31-40,lhs,1.0,2,30,available
+Drone_31-40,lhs,1.05,15,30,available
+Drone_31-40,lhs,1.1,20,30,available
+Drone_31-40,obl,1.0,0,30,available
+Drone_31-40,obl,1.05,15,30,available
+Drone_31-40,obl,1.1,20,30,available
+Drone_31-40,chaotic,1.0,1,30,available
+Drone_31-40,chaotic,1.05,13,30,available
+Drone_31-40,chaotic,1.1,20,30,available
+Drone_31-40,predictions,1.0,7,30,available
+Drone_31-40,predictions,1.05,24,30,available
+Drone_31-40,predictions,1.1,28,30,available
+Drone_31-40,library,1.0,6,30,available
+Drone_31-40,library,1.05,25,30,available
+Drone_31-40,library,1.1,29,30,available
+Drone_31-40,hybrid,1.0,6,30,available
+Drone_31-40,hybrid,1.05,25,30,available
+Drone_31-40,hybrid,1.1,28,30,available
+Drone_31-40,random_baseline,1.0,not run,0,not run
+Drone_31-40,random_baseline,1.05,not run,0,not run
+Drone_31-40,random_baseline,1.1,not run,0,not run
+Drone_31-40,lhs_baseline,1.0,not run,0,not run
+Drone_31-40,lhs_baseline,1.05,not run,0,not run
+Drone_31-40,lhs_baseline,1.1,not run,0,not run
+Drone_31-40,obl_baseline,1.0,not run,0,not run
+Drone_31-40,obl_baseline,1.05,not run,0,not run
+Drone_31-40,obl_baseline,1.1,not run,0,not run
+Drone_31-40,chaotic_baseline,1.0,not run,0,not run
+Drone_31-40,chaotic_baseline,1.05,not run,0,not run
+Drone_31-40,chaotic_baseline,1.1,not run,0,not run
+Drone_31-40,nominal_neighborhood,1.0,not run,0,not run
+Drone_31-40,nominal_neighborhood,1.05,not run,0,not run
+Drone_31-40,nominal_neighborhood,1.1,not run,0,not run
+Drone_41-50,random,1.0,2,30,available
+Drone_41-50,random,1.05,13,30,available
+Drone_41-50,random,1.1,20,30,available
+Drone_41-50,lhs,1.0,4,30,available
+Drone_41-50,lhs,1.05,15,30,available
+Drone_41-50,lhs,1.1,22,30,available
+Drone_41-50,obl,1.0,2,30,available
+Drone_41-50,obl,1.05,15,30,available
+Drone_41-50,obl,1.1,22,30,available
+Drone_41-50,chaotic,1.0,1,30,available
+Drone_41-50,chaotic,1.05,8,30,available
+Drone_41-50,chaotic,1.1,14,30,available
+Drone_41-50,predictions,1.0,6,30,available
+Drone_41-50,predictions,1.05,22,30,available
+Drone_41-50,predictions,1.1,27,30,available
+Drone_41-50,library,1.0,8,30,available
+Drone_41-50,library,1.05,24,30,available
+Drone_41-50,library,1.1,27,30,available
+Drone_41-50,hybrid,1.0,8,30,available
+Drone_41-50,hybrid,1.05,25,30,available
+Drone_41-50,hybrid,1.1,28,30,available
+Drone_41-50,random_baseline,1.0,3,30,available
+Drone_41-50,random_baseline,1.05,10,30,available
+Drone_41-50,random_baseline,1.1,20,30,available
+Drone_41-50,lhs_baseline,1.0,4,30,available
+Drone_41-50,lhs_baseline,1.05,14,30,available
+Drone_41-50,lhs_baseline,1.1,20,30,available
+Drone_41-50,obl_baseline,1.0,4,30,available
+Drone_41-50,obl_baseline,1.05,10,30,available
+Drone_41-50,obl_baseline,1.1,21,30,available
+Drone_41-50,chaotic_baseline,1.0,1,30,available
+Drone_41-50,chaotic_baseline,1.05,12,30,available
+Drone_41-50,chaotic_baseline,1.1,20,30,available
+Drone_41-50,nominal_neighborhood,1.0,3,30,available
+Drone_41-50,nominal_neighborhood,1.05,7,30,available
+Drone_41-50,nominal_neighborhood,1.1,16,30,available

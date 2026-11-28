@@ -1,0 +1,31 @@
+{
+  "method": "chaotic_baseline",
+  "plant": "Drone_42",
+  "seed": 590101,
+  "evaluations": 1800,
+  "optimizer_seconds": 15.183156700019026,
+  "validation_seconds": 0.11150839997571893,
+  "checkpoints": [
+    {
+      "evaluations": 1800,
+      "gains": [
+        16.437741810633735,
+        0.16187978272003142,
+        0.00848810173885999,
+        17.461757223222193,
+        0.1404382393521179,
+        0.04112436693714041,
+        0.3695231536106665,
+        0.0866844047987614
+      ],
+      "passed": true,
+      "fitness": 0.05215420737822541,
+      "training_feasible": true,
+      "mean_settling_s": 0.22766666666666666,
+      "worst_settling_s": 0.327,
+      "max_overshoot_pct": 1.635092161524443,
+      "local_passes": 60,
+      "combined_passes": 0
+    }
+  ]
+}

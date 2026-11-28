@@ -1,0 +1,157 @@
+{
+  "runs": 30,
+  "baseline_evaluated": 30,
+  "baseline_retained": 30,
+  "rows": [
+    {
+      "plant": "Drone_41",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_41",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_41",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_42",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_42",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_42",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_43",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_43",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_43",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_44",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_44",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_44",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_45",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_45",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_45",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_46",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_46",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_46",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_47",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_47",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_47",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_48",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_48",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_48",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_49",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_49",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_49",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_50",
+      "seed": 590101,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_50",
+      "seed": 590102,
+      "baseline_in_selected_swarm": true
+    },
+    {
+      "plant": "Drone_50",
+      "seed": 590103,
+      "baseline_in_selected_swarm": true
+    }
+  ]
+}

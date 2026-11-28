@@ -1,0 +1,31 @@
+{
+  "method": "nominal_neighborhood",
+  "plant": "Drone_43",
+  "seed": 590101,
+  "evaluations": 1800,
+  "optimizer_seconds": 15.164153200021246,
+  "validation_seconds": 0.11293529998511076,
+  "checkpoints": [
+    {
+      "evaluations": 1800,
+      "gains": [
+        13.472085362175573,
+        0.13341139757540896,
+        0.02919696355015843,
+        10.046051060405393,
+        0.06199341298523446,
+        0.002454452959311454,
+        0.4273494183095107,
+        0.006031267331360912
+      ],
+      "passed": false,
+      "fitness": 0.05386154519925144,
+      "training_feasible": true,
+      "mean_settling_s": 0.23316666666666666,
+      "worst_settling_s": 0.33,
+      "max_overshoot_pct": 0.669735104192104,
+      "local_passes": 59,
+      "combined_passes": 0
+    }
+  ]
+}

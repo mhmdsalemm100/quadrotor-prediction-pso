@@ -1,0 +1,58 @@
+FROZEN INITIALIZATION CONTROLS
+
+Audit PASS: 150/150 runs, exactly 1800 unique evaluations each (270000 total). OBL includes 128 screening evaluations. Existing results and frozen inputs unchanged.
+
+Drone_41-50, final quality tolerance 1.05
+Method | Passes / 30 | Median final cost
+random | 13/30 | 0.05548744
+lhs | 15/30 | 0.05333063
+obl | 15/30 | 0.05425064
+chaotic | 8/30 | 0.05796765
+predictions | 22/30 | 0.05249091
+library | 24/30 | 0.05162541
+hybrid | 25/30 | 0.05224947
+random_baseline | 10/30 | 0.05553348
+lhs_baseline | 14/30 | 0.05280135
+obl_baseline | 10/30 | 0.05467540
+chaotic_baseline | 12/30 | 0.05646100
+nominal_neighborhood | 7/30 | 0.05447257
+
+Paired hybrid comparisons (two-sided, five-comparison Holm families):
+Comparator | Seed Holm p | Plant Holm p
+random_baseline | 5.21541e-07 | 0.00976562
+lhs_baseline | 6.91786e-06 | 0.00976562
+obl_baseline | 6.47828e-06 | 0.00976562
+chaotic_baseline | 7.65547e-07 | 0.00976562
+nominal_neighborhood | 4.00469e-07 | 0.00976562
+
+Drone_31-40 tolerance sensitivity
+Method | 1.00 | 1.05 | 1.10
+random | 1 | 15 | 21
+lhs | 2 | 15 | 20
+obl | 0 | 15 | 20
+chaotic | 1 | 13 | 20
+predictions | 7 | 24 | 28
+library | 6 | 25 | 29
+hybrid | 6 | 25 | 28
+random_baseline | not run | not run | not run
+lhs_baseline | not run | not run | not run
+obl_baseline | not run | not run | not run
+chaotic_baseline | not run | not run | not run
+nominal_neighborhood | not run | not run | not run
+
+Drone_41-50 tolerance sensitivity
+Method | 1.00 | 1.05 | 1.10
+random | 2 | 13 | 20
+lhs | 4 | 15 | 22
+obl | 2 | 15 | 22
+chaotic | 1 | 8 | 14
+predictions | 6 | 22 | 27
+library | 8 | 24 | 27
+hybrid | 8 | 25 | 28
+random_baseline | 3 | 10 | 20
+lhs_baseline | 4 | 14 | 20
+obl_baseline | 4 | 10 | 21
+chaotic_baseline | 1 | 12 | 20
+nominal_neighborhood | 3 | 7 | 16
+
+No optimizations or simulations were rerun for tolerance sensitivity. First-set new controls are not run. Plant-level Wilcoxon uses arithmetic mean final costs across three seeds. Original-style log-ratio sign-flip results are provided separately. No hardware trials or model retraining.

@@ -1,0 +1,31 @@
+{
+  "method": "lhs_baseline",
+  "plant": "Drone_45",
+  "seed": 590103,
+  "evaluations": 1800,
+  "optimizer_seconds": 15.186099200014723,
+  "validation_seconds": 0.1103296999935992,
+  "checkpoints": [
+    {
+      "evaluations": 1800,
+      "gains": [
+        15.836930223984245,
+        0.12521772992130983,
+        0.00012233754789311538,
+        16.086690240312205,
+        0.13979784231554818,
+        0.00039429167205756727,
+        0.41513187162249165,
+        0.08755213586348203
+      ],
+      "passed": false,
+      "fitness": 0.04516926085337166,
+      "training_feasible": true,
+      "mean_settling_s": 0.2111666666666667,
+      "worst_settling_s": 0.256,
+      "max_overshoot_pct": 1.4206526328230495,
+      "local_passes": 60,
+      "combined_passes": 0
+    }
+  ]
+}
